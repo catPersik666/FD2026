@@ -6,4 +6,8 @@ package seminar4
  * Примеры: "  Аня  " → "Аня", null → "Гость", "   " → "Гость".
  * Попробуй использовать безопасный вызов ?. и оператор Элвиса ?:, без !!.
  */
-fun displayName(name: String?): String {}
+fun displayName(name: String?): String {
+    val N = name?.trim() ?: return "Гость"
+    if (N.isNotBlank()) return N
+    else return "Гость"
+}
