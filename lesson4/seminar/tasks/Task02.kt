@@ -6,4 +6,12 @@ package seminar4
  * Если число получить нельзя, верни null. Попробуй when, is и toIntOrNull().
  * Примеры: 3 → 3, " 2 " → 2, 2L → null, "0" → null, "пять" → null.
  */
-fun parseSeats(raw: Any?): Int? {}
+fun parseSeats(raw: Any?): Int? {
+    if (!raw is Int && !raw is String) return null
+    if (raw is String) {
+        raw.trim()
+        raw.toIntOrNull() ?: return null
+    }
+    return raw
+
+}
