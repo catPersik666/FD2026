@@ -6,8 +6,10 @@ package seminar4
  * Примеры: "  Аня  " → "Аня", null → "Гость", "   " → "Гость".
  * Попробуй использовать безопасный вызов ?. и оператор Элвиса ?:, без !!.
  */
-fun displayName(name: String?): String {
-    val N = name?.trim() ?: return "Гость"
-    if (N.isNotBlank()) return N
-    else return "Гость"
+fun displayName(name: String?): String = error("Задача 1 пока не решена")
+
+fun main() {
+    println("Задача 01: Kotlin запущен")
+    // После решения раскомментируйте пример ниже.
+    // println(displayName("  Аня  "))
 }

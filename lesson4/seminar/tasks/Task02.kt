@@ -6,12 +6,10 @@ package seminar4
  * Если число получить нельзя, верни null. Попробуй when, is и toIntOrNull().
  * Примеры: 3 → 3, " 2 " → 2, 2L → null, "0" → null, "пять" → null.
  */
-fun parseSeats(raw: Any?): Int? {
-    if (!raw is Int && !raw is String) return null
-    if (raw is String) {
-        raw.trim()
-        raw.toIntOrNull() ?: return null
-    }
-    return raw
+fun parseSeats(raw: Any?): Int? = error("Задача 2 пока не решена")
 
+fun main() {
+    println("Задача 02: Kotlin запущен")
+    // После решения раскомментируйте пример ниже.
+    // println(parseSeats(" 2 "))
 }
